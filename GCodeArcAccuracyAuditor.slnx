@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/GCodeArcAccuracyAuditor/GCodeArcAccuracyAuditor.csproj" />
+  <Project Path="tests/GCodeArcAccuracyAuditor.Tests/GCodeArcAccuracyAuditor.Tests.csproj" />
+</Solution>
